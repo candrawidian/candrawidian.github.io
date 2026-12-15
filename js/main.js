@@ -302,7 +302,7 @@
 
 		mobileMenuOutsideClick();
 		sliderMain();
-		stickyFunction();
+		if ($.fn.stick_in_parent) { stickyFunction(); }
 		owlCrouselFeatureSlide();
 	});
 
